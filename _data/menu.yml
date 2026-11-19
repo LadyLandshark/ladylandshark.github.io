@@ -32,8 +32,8 @@ entries:
         url: https://github.com/LadyLandshark
       - title: Twitch
         url: https://www.twitch.tv/ladylandshark
-      - title: LinkedIn
-        url: https://www.linkedin.com/in/khill-hillk
+          #- title: LinkedIn
+          #  url: https://www.linkedin.com/in/khill-hillk
       - title: CV
         url: academic_cv.pdf
         
