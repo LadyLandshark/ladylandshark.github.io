@@ -1,7 +1,8 @@
 ---
 layout: post
-category: radio
+category: playlist
 ---
+(12/8/26)
 Live With Me- The Rolling Stones 
   
 Diddy Wah Diddy- Captain Beefheart  
